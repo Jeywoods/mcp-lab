@@ -1,0 +1,8 @@
+.venv/
+.env
+students.csv
+*.db
+__pycache__/
+*.pyc
+presentation/output/
+presentation/last_update.txt
